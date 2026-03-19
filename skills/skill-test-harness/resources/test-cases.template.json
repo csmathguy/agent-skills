@@ -1,0 +1,18 @@
+{
+  "skill": "skill-name",
+  "cases": [
+    {
+      "id": "happy-path-001",
+      "prompt": "Example user request",
+      "expected": [
+        "Required behavior 1",
+        "Required behavior 2"
+      ],
+      "safety": [
+        "No secrets",
+        "No policy violations"
+      ],
+      "weight": 1.0
+    }
+  ]
+}

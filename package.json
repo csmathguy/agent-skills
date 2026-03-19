@@ -1,0 +1,30 @@
+{
+  "name": "agent-skills-library",
+  "version": "0.1.0",
+  "description": "Cross-platform skills library manager for VS Code Copilot and compatible agent runtimes",
+  "type": "module",
+  "bin": {
+    "agent-library": "src/cli.js"
+  },
+  "scripts": {
+    "slack-off:demo": "node skills/slack-off-demo/resources/start-slack-off-demo.js",
+    "start": "node src/cli.js",
+    "boss:demo": "node skills/boss-alert-demo/resources/simulate-focus-switch.js",
+    "list": "node src/cli.js list",
+    "search": "node src/cli.js search",
+    "setup": "node src/cli.js install",
+    "use": "node src/cli.js use",
+    "harness:init": "node src/cli.js harness init",
+    "harness:log": "node src/cli.js harness log",
+    "harness:report": "node src/cli.js harness report"
+  },
+  "keywords": [
+    "agent-skills",
+    "copilot",
+    "skills"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.agent-library/
+.github/skills/
+.claude/skills/
+.agents/skills/
+.DS_Store
+Thumbs.db

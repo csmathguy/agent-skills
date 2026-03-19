@@ -1,0 +1,56 @@
+version: 1
+
+default_profiles:
+  workspace-copilot:
+    description: Workspace-local Copilot skills
+    path: .github/skills
+  workspace-claude:
+    description: Workspace-local Claude-compatible skills
+    path: .claude/skills
+  workspace-agents:
+    description: Workspace-local generic agents skills
+    path: .agents/skills
+  user-copilot:
+    description: User-level Copilot skills
+    path: ~/.copilot/skills
+  user-claude:
+    description: User-level Claude-compatible skills
+    path: ~/.claude/skills
+  user-agents:
+    description: User-level generic agents skills
+    path: ~/.agents/skills
+
+library:
+  skills:
+    - name: boss-alert-demo
+      description: Playful, opt-in focus switch demo with transparent trigger handling for presentations.
+      source: ./skills/boss-alert-demo/SKILL.md
+    - name: presentation-builder
+      description: Builds technical presentation outlines, demo scripts, and speaker notes.
+      source: ./skills/presentation-builder/SKILL.md
+    - name: repo-onboarder
+      description: Creates onboarding steps for connecting this skills library across repositories and developer machines.
+      source: ./skills/repo-onboarder/SKILL.md
+    - name: skill-builder
+      description: Builds new skills with a guided questionnaire and a tutorial mode that teaches each step using the 5Ws.
+      source: ./skills/skill-builder/SKILL.md
+    - name: skill-diagrammer
+      description: Creates Mermaid diagrams and workflow visuals for skills, dependencies, and onboarding flows.
+      source: ./skills/skill-diagrammer/SKILL.md
+    - name: skill-retire
+      description: Retires or archives skills safely with migration notes and deprecation messaging.
+      source: ./skills/skill-retire/SKILL.md
+    - name: skill-test-harness
+      description: Creates test plans and validation checklists for skills.
+      source: ./skills/skill-test-harness/SKILL.md
+    - name: slack-off-demo
+      description: Starts a transparent break-mode demo page and explicitly returns to a focus checklist.
+      source: ./skills/slack-off-demo/SKILL.md
+    - name: slack-poster
+      description: Posts Slack messages on behalf of the user with explicit confirmation and env-based auth.
+      source: ./skills/slack-poster/SKILL.md
+    - name: team-task-planner
+      description: Converts feature requests into implementation plans with milestones, risks, and test strategy.
+      source: ./skills/team-task-planner/SKILL.md
+  agents: []
+  prompts: []
